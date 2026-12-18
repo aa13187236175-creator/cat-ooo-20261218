@@ -5,7 +5,7 @@ from pathlib import Path
 LINE = (
     "Out of office: my human is on vacation, so I am napping on their "
     "keyboard until further notice. For urgent matters, shake the treat "
-    "bag and wait for a supervisor with thumbs."
+    "bag twice and wait for a supervisor with thumbs."
 )
 
 
